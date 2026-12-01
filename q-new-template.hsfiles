@@ -23,11 +23,11 @@ description:         Please see the README on GitHub at <https://github.com/{{gi
 dependencies:
 - base >= 4.7 && < 5
 
+ghc-options:
+- -Wall
+
 library:
   source-dirs: src
-  when:
-  - condition: false
-    other-modules: Paths_kata  
 
 executables:
   {{name}}-exe:
